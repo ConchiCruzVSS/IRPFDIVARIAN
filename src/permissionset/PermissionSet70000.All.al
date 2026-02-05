@@ -1,0 +1,53 @@
+permissionset 70000 "All"
+{
+    Access = Internal;
+    Assignable = true;
+    Caption = 'All permissions', Locked = true;
+
+    Permissions =
+         codeunit "IBA.IRPF.ANSI to ASCII convert" = X,
+         codeunit "IBA.IRPF.Eventos" = X,
+         codeunit "IBA.IRPF.Initialize Setup" = X,
+         codeunit "IBA.IRPF.IntegrPaymentProv" = X,
+         codeunit "IBA.IRPF.Reg. C/G-Mov. ret." = X,
+         page "IBA.IRPF.Datos adicionales 190" = X,
+         page "IBA.IRPF.Declaracion IRPF" = X,
+         page "IBA.IRPF.Inmuebles proveedor" = X,
+         page "IBA.IRPF.List Subclaves Percep" = X,
+         page "IBA.IRPF.Lista Claves Percep" = X,
+         page "IBA.IRPF.Lista Tipos Perceptor" = X,
+         page "IBA.IRPF.Movs. retencion" = X,
+         page "IBA.IRPF.Movs. retencion venta" = X,
+         report "IBA.IRPF.Certificado ret" = X,
+         report "IBA.IRPF.Detalle IRPF" = X,
+         report "IBA.IRPF.Generar decl 115" = X,
+         report "IBA.IRPF.Generar decl IRPF" = X,
+         report "IBA.IRPF.Generar decl. 123/193" = X,
+         report "IBA.IRPF.Generar fich 111 v1.8" = X,
+         report "IBA.IRPF.Generar fichero 115" = X,
+         report "IBA.IRPF.Generar fichero 123" = X,
+         report "IBA.IRPF.Generar fichero 180" = X,
+         report "IBA.IRPF.Generar fichero 190" = X,
+         report "IBA.IRPF.Generar fichero 193" = X,
+         report "IBA.IRPF.Informe de IRPF" = X,
+         table "IBA.IRPF.Claves de Percepcion" = X,
+         table "IBA.IRPF.Datos adic. M190" = X,
+         table "IBA.IRPF.Declaracion 115" = X,
+         table "IBA.IRPF.Declaracion 123-193" = X,
+         table "IBA.IRPF.Declaracion 190" = X,
+         table "IBA.IRPF.Inmuebles proveedores" = X,
+         table "IBA.IRPF.Mov. retencion" = X,
+         table "IBA.IRPF.Mov. retencion venta" = X,
+         table "IBA.IRPF.Subclaves Percepcion" = X,
+         table "IBA.IRPF.Tipo de Perceptor" = X,
+         tabledata "IBA.IRPF.Claves de Percepcion" = RIMD,
+         tabledata "IBA.IRPF.Datos adic. M190" = RIMD,
+         tabledata "IBA.IRPF.Declaracion 115" = RIMD,
+         tabledata "IBA.IRPF.Declaracion 123-193" = RIMD,
+         tabledata "IBA.IRPF.Declaracion 190" = RIMD,
+         tabledata "IBA.IRPF.Inmuebles proveedores" = RIMD,
+         tabledata "IBA.IRPF.Mov. retencion" = RIMD,
+         tabledata "IBA.IRPF.Mov. retencion venta" = RIMD,
+         tabledata "IBA.IRPF.Subclaves Percepcion" = RIMD,
+         tabledata "IBA.IRPF.Tipo de Perceptor" = RIMD;
+}
